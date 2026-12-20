@@ -1,0 +1,1277 @@
+{
+  "schema": "basketball-playbook-v1",
+  "theme": "4B",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "meta": {
+    "introHook": "今天我们讲",
+    "eyebrow": "战术拆解 · 局部配合",
+    "titlePart1": "西班牙",
+    "titlePart2": "挡拆",
+    "voice": "白桦"
+  },
+  "beats": [
+    {
+      "id": 1,
+      "title": "3号位直线提上",
+      "moveDur": 1.1,
+      "pauseDur": 1,
+      "camera3d": "top_45",
+      "subtitle": "注意看，3号位直接[直线提上]给1号位做掩护",
+      "ballHolder": "O1",
+      "passTo": "",
+      "players": {
+        "O1": {
+          "active": true,
+          "x": 508,
+          "y": 680,
+          "endX": 508,
+          "endY": 680,
+          "pathType": "none",
+          "cx": 508,
+          "cy": 580,
+          "viaX": 508,
+          "viaY": 580,
+          "isScreen": false
+        },
+        "O2": {
+          "active": true,
+          "x": 367,
+          "y": 243,
+          "endX": 367,
+          "endY": 243,
+          "pathType": "none",
+          "cx": 230,
+          "cy": 400,
+          "viaX": 240,
+          "viaY": 400,
+          "isScreen": false
+        },
+        "O3": {
+          "active": true,
+          "x": 740,
+          "y": 370,
+          "endX": 597,
+          "endY": 580,
+          "pathType": "line",
+          "cx": 650,
+          "cy": 440,
+          "viaX": 650,
+          "viaY": 440,
+          "isScreen": true,
+          "screenAngle": 90
+        },
+        "O4": {
+          "active": false,
+          "x": 160,
+          "y": 200,
+          "endX": 160,
+          "endY": 200,
+          "pathType": "none",
+          "cx": 160,
+          "cy": 200,
+          "viaX": 160,
+          "viaY": 200,
+          "isScreen": false
+        },
+        "O5": {
+          "active": false,
+          "x": 640,
+          "y": 220,
+          "endX": 640,
+          "endY": 220,
+          "pathType": "none",
+          "cx": 640,
+          "cy": 220,
+          "viaX": 640,
+          "viaY": 220,
+          "isScreen": false
+        },
+        "D1": {
+          "active": true,
+          "x": 512,
+          "y": 590,
+          "endX": 512,
+          "endY": 590,
+          "pathType": "none",
+          "cx": 512,
+          "cy": 590,
+          "viaX": 512,
+          "viaY": 590,
+          "isScreen": false
+        },
+        "D2": {
+          "active": true,
+          "x": 462,
+          "y": 170,
+          "endX": 462,
+          "endY": 170,
+          "pathType": "none",
+          "cx": 260,
+          "cy": 440,
+          "viaX": 260,
+          "viaY": 440,
+          "isScreen": false
+        },
+        "D3": {
+          "active": true,
+          "x": 660,
+          "y": 320,
+          "endX": 579,
+          "endY": 469,
+          "pathType": "line",
+          "cx": 630,
+          "cy": 375,
+          "viaX": 630,
+          "viaY": 375,
+          "isScreen": false
+        },
+        "D4": {
+          "active": false,
+          "x": 220,
+          "y": 200,
+          "endX": 220,
+          "endY": 200,
+          "pathType": "none",
+          "cx": 220,
+          "cy": 200,
+          "viaX": 220,
+          "viaY": 200,
+          "isScreen": false
+        },
+        "D5": {
+          "active": false,
+          "x": 590,
+          "y": 200,
+          "endX": 590,
+          "endY": 200,
+          "pathType": "none",
+          "cx": 590,
+          "cy": 200,
+          "viaX": 590,
+          "viaY": 200,
+          "isScreen": false
+        }
+      },
+      "spotlight": [
+        "O1",
+        "O3"
+      ],
+      "callouts": [
+        {
+          "x": 597,
+          "y": 510,
+          "text": "正面掩护",
+          "tone": "orange"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "1号位借掩护突破",
+      "moveDur": 1.1,
+      "pauseDur": 1,
+      "camera3d": "screen_closeup",
+      "subtitle": "1号位借掩护[曲线突破]，把防守3号位吸过来",
+      "ballHolder": "O1",
+      "passTo": "",
+      "players": {
+        "O1": {
+          "active": true,
+          "x": 508,
+          "y": 680,
+          "endX": 680,
+          "endY": 568,
+          "pathType": "curve",
+          "cx": 634,
+          "cy": 712,
+          "viaX": 508,
+          "viaY": 580,
+          "isScreen": false
+        },
+        "O2": {
+          "active": true,
+          "x": 367,
+          "y": 243,
+          "endX": 367,
+          "endY": 243,
+          "pathType": "none",
+          "cx": 260,
+          "cy": 360,
+          "viaX": 265,
+          "viaY": 375,
+          "isScreen": false
+        },
+        "O3": {
+          "active": true,
+          "x": 597,
+          "y": 580,
+          "endX": 597,
+          "endY": 580,
+          "pathType": "none",
+          "cx": 650,
+          "cy": 440,
+          "viaX": 650,
+          "viaY": 440,
+          "isScreen": true
+        },
+        "O4": {
+          "active": false,
+          "x": 160,
+          "y": 200,
+          "endX": 160,
+          "endY": 200,
+          "pathType": "none",
+          "cx": 160,
+          "cy": 200,
+          "viaX": 160,
+          "viaY": 200,
+          "isScreen": false
+        },
+        "O5": {
+          "active": false,
+          "x": 640,
+          "y": 220,
+          "endX": 640,
+          "endY": 220,
+          "pathType": "none",
+          "cx": 640,
+          "cy": 220,
+          "viaX": 640,
+          "viaY": 220,
+          "isScreen": false
+        },
+        "D1": {
+          "active": true,
+          "x": 512,
+          "y": 590,
+          "endX": 512,
+          "endY": 590,
+          "pathType": "none",
+          "cx": 512,
+          "cy": 590,
+          "viaX": 512,
+          "viaY": 590,
+          "isScreen": false
+        },
+        "D2": {
+          "active": true,
+          "x": 462,
+          "y": 170,
+          "endX": 462,
+          "endY": 170,
+          "pathType": "none",
+          "cx": 260,
+          "cy": 440,
+          "viaX": 260,
+          "viaY": 440,
+          "isScreen": false
+        },
+        "D3": {
+          "active": true,
+          "x": 579,
+          "y": 469,
+          "endX": 670,
+          "endY": 496,
+          "pathType": "line",
+          "cx": 589,
+          "cy": 419,
+          "viaX": 579,
+          "viaY": 369,
+          "isScreen": false
+        },
+        "D4": {
+          "active": false,
+          "x": 220,
+          "y": 200,
+          "endX": 220,
+          "endY": 200,
+          "pathType": "none",
+          "cx": 220,
+          "cy": 200,
+          "viaX": 220,
+          "viaY": 200,
+          "isScreen": false
+        },
+        "D5": {
+          "active": false,
+          "x": 590,
+          "y": 200,
+          "endX": 590,
+          "endY": 200,
+          "pathType": "none",
+          "cx": 590,
+          "cy": 200,
+          "viaX": 590,
+          "viaY": 200,
+          "isScreen": false
+        }
+      },
+      "spotlight": [
+        "O1",
+        "D3"
+      ],
+      "callouts": [
+        {
+          "x": 680,
+          "y": 635,
+          "text": "借掩护突破",
+          "tone": "orange"
+        }
+      ]
+    },
+    {
+      "id": 1797753512217,
+      "title": "防守追防与护筐",
+      "moveDur": 1.1,
+      "pauseDur": 1,
+      "camera3d": "screen_closeup",
+      "subtitle": "防守1号位追防上来，防守3号位[退回篮下]护筐",
+      "ballHolder": "O1",
+      "passTo": "",
+      "players": {
+        "O1": {
+          "active": true,
+          "x": 680,
+          "y": 568,
+          "endX": 700,
+          "endY": 469,
+          "pathType": "line",
+          "cx": 690,
+          "cy": 518,
+          "viaX": 680,
+          "viaY": 468,
+          "isScreen": false
+        },
+        "O2": {
+          "active": true,
+          "x": 367,
+          "y": 243,
+          "endX": 367,
+          "endY": 243,
+          "pathType": "none",
+          "cx": 200,
+          "cy": 520,
+          "viaX": 200,
+          "viaY": 520,
+          "isScreen": false
+        },
+        "O3": {
+          "active": true,
+          "x": 597,
+          "y": 580,
+          "endX": 597,
+          "endY": 580,
+          "pathType": "none",
+          "cx": 607,
+          "cy": 530,
+          "viaX": 597,
+          "viaY": 480,
+          "isScreen": false
+        },
+        "O4": {
+          "active": false,
+          "x": 160,
+          "y": 200,
+          "endX": 160,
+          "endY": 200,
+          "pathType": "none",
+          "cx": 160,
+          "cy": 200,
+          "viaX": 160,
+          "viaY": 200,
+          "isScreen": false
+        },
+        "O5": {
+          "active": false,
+          "x": 640,
+          "y": 220,
+          "endX": 640,
+          "endY": 220,
+          "pathType": "none",
+          "cx": 640,
+          "cy": 220,
+          "viaX": 640,
+          "viaY": 220,
+          "isScreen": false
+        },
+        "D1": {
+          "active": true,
+          "x": 512,
+          "y": 590,
+          "endX": 627,
+          "endY": 454,
+          "pathType": "line",
+          "cx": 522,
+          "cy": 540,
+          "viaX": 512,
+          "viaY": 490,
+          "isScreen": false
+        },
+        "D2": {
+          "active": true,
+          "x": 462,
+          "y": 170,
+          "endX": 462,
+          "endY": 170,
+          "pathType": "none",
+          "cx": 260,
+          "cy": 440,
+          "viaX": 260,
+          "viaY": 440,
+          "isScreen": false
+        },
+        "D3": {
+          "active": true,
+          "x": 670,
+          "y": 496,
+          "endX": 538,
+          "endY": 375,
+          "pathType": "line",
+          "cx": 680,
+          "cy": 446,
+          "viaX": 670,
+          "viaY": 396,
+          "isScreen": false
+        },
+        "D4": {
+          "active": false,
+          "x": 220,
+          "y": 200,
+          "endX": 220,
+          "endY": 200,
+          "pathType": "none",
+          "cx": 220,
+          "cy": 200,
+          "viaX": 220,
+          "viaY": 200,
+          "isScreen": false
+        },
+        "D5": {
+          "active": false,
+          "x": 590,
+          "y": 200,
+          "endX": 590,
+          "endY": 200,
+          "pathType": "none",
+          "cx": 590,
+          "cy": 200,
+          "viaX": 590,
+          "viaY": 200,
+          "isScreen": false
+        }
+      },
+      "spotlight": [
+        "D1",
+        "D3"
+      ],
+      "callouts": [
+        {
+          "x": 538,
+          "y": 310,
+          "text": "被迫护筐",
+          "tone": "blue"
+        }
+      ]
+    },
+    {
+      "id": 1797753584095,
+      "title": "2号位上提背掩护",
+      "moveDur": 1.1,
+      "pauseDur": 1,
+      "camera3d": "screen_closeup",
+      "subtitle": "2号位悄悄上提，在防守身后做[背掩护]卡住位置",
+      "ballHolder": "O1",
+      "passTo": "",
+      "players": {
+        "O1": {
+          "active": true,
+          "x": 700,
+          "y": 469,
+          "endX": 700,
+          "endY": 469,
+          "pathType": "none",
+          "cx": 700,
+          "cy": 469,
+          "viaX": 700,
+          "viaY": 469,
+          "isScreen": false
+        },
+        "O2": {
+          "active": true,
+          "x": 367,
+          "y": 243,
+          "endX": 477,
+          "endY": 346,
+          "pathType": "line",
+          "cx": 377,
+          "cy": 193,
+          "viaX": 367,
+          "viaY": 143,
+          "isScreen": true,
+          "screenAngle": 105
+        },
+        "O3": {
+          "active": true,
+          "x": 597,
+          "y": 580,
+          "endX": 489,
+          "endY": 454,
+          "pathType": "line",
+          "cx": 607,
+          "cy": 530,
+          "viaX": 597,
+          "viaY": 480,
+          "isScreen": false
+        },
+        "O4": {
+          "active": false,
+          "x": 160,
+          "y": 200,
+          "endX": 160,
+          "endY": 200,
+          "pathType": "none",
+          "cx": 160,
+          "cy": 200,
+          "viaX": 160,
+          "viaY": 200,
+          "isScreen": false
+        },
+        "O5": {
+          "active": false,
+          "x": 640,
+          "y": 220,
+          "endX": 640,
+          "endY": 220,
+          "pathType": "none",
+          "cx": 640,
+          "cy": 220,
+          "viaX": 640,
+          "viaY": 220,
+          "isScreen": false
+        },
+        "D1": {
+          "active": true,
+          "x": 627,
+          "y": 454,
+          "endX": 627,
+          "endY": 454,
+          "pathType": "none",
+          "cx": 627,
+          "cy": 454,
+          "viaX": 627,
+          "viaY": 454,
+          "isScreen": false
+        },
+        "D2": {
+          "active": true,
+          "x": 462,
+          "y": 170,
+          "endX": 532,
+          "endY": 266,
+          "pathType": "line",
+          "cx": 472,
+          "cy": 125,
+          "viaX": 462,
+          "viaY": 80,
+          "isScreen": false
+        },
+        "D3": {
+          "active": true,
+          "x": 538,
+          "y": 375,
+          "endX": 538,
+          "endY": 375,
+          "pathType": "none",
+          "cx": 571,
+          "cy": 395,
+          "viaX": 571,
+          "viaY": 395,
+          "isScreen": false
+        },
+        "D4": {
+          "active": false,
+          "x": 220,
+          "y": 200,
+          "endX": 220,
+          "endY": 200,
+          "pathType": "none",
+          "cx": 220,
+          "cy": 200,
+          "viaX": 220,
+          "viaY": 200,
+          "isScreen": false
+        },
+        "D5": {
+          "active": false,
+          "x": 590,
+          "y": 200,
+          "endX": 590,
+          "endY": 200,
+          "pathType": "none",
+          "cx": 590,
+          "cy": 200,
+          "viaX": 590,
+          "viaY": 200,
+          "isScreen": false
+        }
+      },
+      "spotlight": [
+        "O2",
+        "D3"
+      ],
+      "callouts": [
+        {
+          "x": 477,
+          "y": 280,
+          "text": "背掩护卡位",
+          "tone": "orange"
+        }
+      ]
+    },
+    {
+      "id": 1797753702898,
+      "title": "3号位顺下高吊空接",
+      "moveDur": 1.1,
+      "pauseDur": 1,
+      "camera3d": "screen_closeup",
+      "subtitle": "3号位顺下直插篮下，1号位直接送出[高吊空接]",
+      "ballHolder": "O1",
+      "passTo": "O3",
+      "players": {
+        "O1": {
+          "active": true,
+          "x": 700,
+          "y": 469,
+          "endX": 700,
+          "endY": 469,
+          "pathType": "none",
+          "cx": 700,
+          "cy": 469,
+          "viaX": 700,
+          "viaY": 469,
+          "isScreen": false
+        },
+        "O2": {
+          "active": true,
+          "x": 477,
+          "y": 346,
+          "endX": 477,
+          "endY": 346,
+          "pathType": "none",
+          "cx": 477,
+          "cy": 346,
+          "viaX": 477,
+          "viaY": 346,
+          "isScreen": false
+        },
+        "O3": {
+          "active": true,
+          "x": 489,
+          "y": 454,
+          "endX": 475,
+          "endY": 180,
+          "pathType": "curve",
+          "cx": 377,
+          "cy": 389,
+          "viaX": 528,
+          "viaY": 405,
+          "isScreen": false
+        },
+        "O4": {
+          "active": false,
+          "x": 160,
+          "y": 200,
+          "endX": 160,
+          "endY": 200,
+          "pathType": "none",
+          "cx": 160,
+          "cy": 200,
+          "viaX": 160,
+          "viaY": 200,
+          "isScreen": false
+        },
+        "O5": {
+          "active": false,
+          "x": 640,
+          "y": 220,
+          "endX": 640,
+          "endY": 220,
+          "pathType": "none",
+          "cx": 640,
+          "cy": 220,
+          "viaX": 640,
+          "viaY": 220,
+          "isScreen": false
+        },
+        "D1": {
+          "active": true,
+          "x": 627,
+          "y": 454,
+          "endX": 627,
+          "endY": 454,
+          "pathType": "none",
+          "cx": 627,
+          "cy": 454,
+          "viaX": 627,
+          "viaY": 454,
+          "isScreen": false
+        },
+        "D2": {
+          "active": true,
+          "x": 532,
+          "y": 266,
+          "endX": 532,
+          "endY": 266,
+          "pathType": "none",
+          "cx": 542,
+          "cy": 216,
+          "viaX": 532,
+          "viaY": 166,
+          "isScreen": false
+        },
+        "D3": {
+          "active": true,
+          "x": 538,
+          "y": 375,
+          "endX": 538,
+          "endY": 375,
+          "pathType": "none",
+          "cx": 538,
+          "cy": 375,
+          "viaX": 538,
+          "viaY": 375,
+          "isScreen": false
+        },
+        "D4": {
+          "active": false,
+          "x": 220,
+          "y": 200,
+          "endX": 220,
+          "endY": 200,
+          "pathType": "none",
+          "cx": 220,
+          "cy": 200,
+          "viaX": 220,
+          "viaY": 200,
+          "isScreen": false
+        },
+        "D5": {
+          "active": false,
+          "x": 590,
+          "y": 200,
+          "endX": 590,
+          "endY": 200,
+          "pathType": "none",
+          "cx": 590,
+          "cy": 200,
+          "viaX": 590,
+          "viaY": 200,
+          "isScreen": false
+        }
+      },
+      "spotlight": [
+        "O1",
+        "O3"
+      ],
+      "zones": [
+        {
+          "x": 475,
+          "y": 180,
+          "r": 85,
+          "color": "orange"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 475,
+          "y": 120,
+          "text": "高吊空接",
+          "tone": "orange"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "变式一：3号位顺下吸防",
+      "moveDur": 1.1,
+      "pauseDur": 0.9,
+      "camera3d": "baseline_low",
+      "chapterCard": {
+        "eyebrow": "战术变式",
+        "title": "变式一",
+        "sub": "外弹三分"
+      },
+      "subtitle": "3号位继续顺下冲击篮下，把防守2号位[吸进内线]补防",
+      "ballHolder": "O1",
+      "passTo": "",
+      "spotlight": [
+        "O3",
+        "D2"
+      ],
+      "callouts": [
+        {
+          "x": 688,
+          "y": 94,
+          "text": "防守被迫协防",
+          "tone": "blue"
+        }
+      ],
+      "players": {
+        "O1": {
+          "active": true,
+          "x": 700,
+          "y": 469,
+          "endX": 700,
+          "endY": 469,
+          "pathType": "none",
+          "cx": 700,
+          "cy": 469,
+          "viaX": 700,
+          "viaY": 469,
+          "isScreen": false
+        },
+        "O2": {
+          "active": true,
+          "x": 477,
+          "y": 346,
+          "endX": 477,
+          "endY": 346,
+          "pathType": "none",
+          "cx": 377,
+          "cy": 193,
+          "viaX": 367,
+          "viaY": 143,
+          "isScreen": false,
+          "screenAngle": 105
+        },
+        "O3": {
+          "active": true,
+          "x": 475,
+          "y": 180,
+          "endX": 475,
+          "endY": 180,
+          "pathType": "none",
+          "cx": 390,
+          "cy": 350,
+          "viaX": 597,
+          "viaY": 480,
+          "isScreen": false
+        },
+        "O4": {
+          "active": false,
+          "x": 160,
+          "y": 200,
+          "endX": 160,
+          "endY": 200,
+          "pathType": "none",
+          "cx": 160,
+          "cy": 200,
+          "viaX": 160,
+          "viaY": 200,
+          "isScreen": false
+        },
+        "O5": {
+          "active": false,
+          "x": 640,
+          "y": 220,
+          "endX": 640,
+          "endY": 220,
+          "pathType": "none",
+          "cx": 640,
+          "cy": 220,
+          "viaX": 640,
+          "viaY": 220,
+          "isScreen": false
+        },
+        "D1": {
+          "active": true,
+          "x": 627,
+          "y": 454,
+          "endX": 627,
+          "endY": 454,
+          "pathType": "none",
+          "cx": 627,
+          "cy": 454,
+          "viaX": 627,
+          "viaY": 454,
+          "isScreen": false
+        },
+        "D2": {
+          "active": true,
+          "x": 532,
+          "y": 266,
+          "endX": 530,
+          "endY": 169,
+          "pathType": "line",
+          "cx": 472,
+          "cy": 125,
+          "viaX": 462,
+          "viaY": 80,
+          "isScreen": false
+        },
+        "D3": {
+          "active": true,
+          "x": 538,
+          "y": 375,
+          "endX": 538,
+          "endY": 375,
+          "pathType": "none",
+          "cx": 571,
+          "cy": 395,
+          "viaX": 571,
+          "viaY": 395,
+          "isScreen": false
+        },
+        "D4": {
+          "active": false,
+          "x": 220,
+          "y": 200,
+          "endX": 220,
+          "endY": 200,
+          "pathType": "none",
+          "cx": 220,
+          "cy": 200,
+          "viaX": 220,
+          "viaY": 200,
+          "isScreen": false
+        },
+        "D5": {
+          "active": false,
+          "x": 590,
+          "y": 200,
+          "endX": 590,
+          "endY": 200,
+          "pathType": "none",
+          "cx": 590,
+          "cy": 200,
+          "viaX": 590,
+          "viaY": 200,
+          "isScreen": false
+        }
+      }
+    },
+    {
+      "id": 7,
+      "title": "3号位上提给2号位反掩护",
+      "moveDur": 1.1,
+      "pauseDur": 0.9,
+      "camera3d": "top_45",
+      "subtitle": "3号位顺势[上提反掩护]，帮2号位挡出外弹空间",
+      "ballHolder": "O1",
+      "passTo": "",
+      "spotlight": [
+        "O3",
+        "O2"
+      ],
+      "callouts": [
+        {
+          "x": 427,
+          "y": 235,
+          "text": "上提反掩护",
+          "tone": "orange"
+        }
+      ],
+      "players": {
+        "O1": {
+          "active": true,
+          "x": 700,
+          "y": 469,
+          "endX": 700,
+          "endY": 469,
+          "pathType": "none",
+          "cx": 700,
+          "cy": 469,
+          "viaX": 700,
+          "viaY": 469,
+          "isScreen": false
+        },
+        "O2": {
+          "active": true,
+          "x": 477,
+          "y": 346,
+          "endX": 477,
+          "endY": 346,
+          "pathType": "none",
+          "cx": 377,
+          "cy": 193,
+          "viaX": 330,
+          "viaY": 380,
+          "isScreen": false,
+          "screenAngle": 105
+        },
+        "O3": {
+          "active": true,
+          "x": 475,
+          "y": 180,
+          "endX": 512,
+          "endY": 323,
+          "pathType": "line",
+          "cx": 485,
+          "cy": 130,
+          "viaX": 475,
+          "viaY": 80,
+          "isScreen": true,
+          "screenAngle": 90
+        },
+        "O4": {
+          "active": false,
+          "x": 160,
+          "y": 200,
+          "endX": 160,
+          "endY": 200,
+          "pathType": "none",
+          "cx": 160,
+          "cy": 200,
+          "viaX": 160,
+          "viaY": 200,
+          "isScreen": false
+        },
+        "O5": {
+          "active": false,
+          "x": 640,
+          "y": 220,
+          "endX": 640,
+          "endY": 220,
+          "pathType": "none",
+          "cx": 640,
+          "cy": 220,
+          "viaX": 640,
+          "viaY": 220,
+          "isScreen": false
+        },
+        "D1": {
+          "active": true,
+          "x": 627,
+          "y": 454,
+          "endX": 627,
+          "endY": 454,
+          "pathType": "none",
+          "cx": 627,
+          "cy": 454,
+          "viaX": 627,
+          "viaY": 454,
+          "isScreen": false
+        },
+        "D2": {
+          "active": true,
+          "x": 530,
+          "y": 169,
+          "endX": 530,
+          "endY": 169,
+          "pathType": "none",
+          "cx": 472,
+          "cy": 125,
+          "viaX": 462,
+          "viaY": 80,
+          "isScreen": false
+        },
+        "D3": {
+          "active": true,
+          "x": 538,
+          "y": 375,
+          "endX": 538,
+          "endY": 375,
+          "pathType": "none",
+          "cx": 571,
+          "cy": 395,
+          "viaX": 571,
+          "viaY": 395,
+          "isScreen": false
+        },
+        "D4": {
+          "active": false,
+          "x": 220,
+          "y": 200,
+          "endX": 220,
+          "endY": 200,
+          "pathType": "none",
+          "cx": 220,
+          "cy": 200,
+          "viaX": 220,
+          "viaY": 200,
+          "isScreen": false
+        },
+        "D5": {
+          "active": false,
+          "x": 590,
+          "y": 200,
+          "endX": 590,
+          "endY": 200,
+          "pathType": "none",
+          "cx": 590,
+          "cy": 200,
+          "viaX": 590,
+          "viaY": 200,
+          "isScreen": false
+        }
+      }
+    },
+    {
+      "id": 8,
+      "title": "1号位横传外弹三分",
+      "moveDur": 1,
+      "pauseDur": 1.1,
+      "camera3d": "top_45",
+      "subtitle": "1号位直接横传给外弹的2号位，[空位三分]稳稳出手",
+      "ballHolder": "O1",
+      "passTo": "O2",
+      "spotlight": [
+        "O1",
+        "O2"
+      ],
+      "zones": [
+        {
+          "x": 83,
+          "y": 335,
+          "r": 90,
+          "color": "orange"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 135,
+          "y": 419,
+          "text": "接球三分",
+          "tone": "orange"
+        }
+      ],
+      "players": {
+        "O1": {
+          "active": true,
+          "x": 700,
+          "y": 469,
+          "endX": 700,
+          "endY": 469,
+          "pathType": "none",
+          "cx": 700,
+          "cy": 469,
+          "viaX": 700,
+          "viaY": 469,
+          "isScreen": false
+        },
+        "O2": {
+          "active": true,
+          "x": 477,
+          "y": 346,
+          "endX": 83,
+          "endY": 335,
+          "pathType": "curve",
+          "cx": 312,
+          "cy": 429,
+          "viaX": 477,
+          "viaY": 246,
+          "isScreen": false,
+          "screenAngle": 105
+        },
+        "O3": {
+          "active": true,
+          "x": 512,
+          "y": 323,
+          "endX": 512,
+          "endY": 323,
+          "pathType": "none",
+          "cx": 390,
+          "cy": 350,
+          "viaX": 597,
+          "viaY": 480,
+          "isScreen": false
+        },
+        "O4": {
+          "active": false,
+          "x": 160,
+          "y": 200,
+          "endX": 160,
+          "endY": 200,
+          "pathType": "none",
+          "cx": 160,
+          "cy": 200,
+          "viaX": 160,
+          "viaY": 200,
+          "isScreen": false
+        },
+        "O5": {
+          "active": false,
+          "x": 640,
+          "y": 220,
+          "endX": 640,
+          "endY": 220,
+          "pathType": "none",
+          "cx": 640,
+          "cy": 220,
+          "viaX": 640,
+          "viaY": 220,
+          "isScreen": false
+        },
+        "D1": {
+          "active": true,
+          "x": 627,
+          "y": 454,
+          "endX": 627,
+          "endY": 454,
+          "pathType": "none",
+          "cx": 627,
+          "cy": 454,
+          "viaX": 627,
+          "viaY": 454,
+          "isScreen": false
+        },
+        "D2": {
+          "active": true,
+          "x": 530,
+          "y": 169,
+          "endX": 530,
+          "endY": 169,
+          "pathType": "none",
+          "cx": 472,
+          "cy": 125,
+          "viaX": 462,
+          "viaY": 80,
+          "isScreen": false
+        },
+        "D3": {
+          "active": true,
+          "x": 538,
+          "y": 375,
+          "endX": 538,
+          "endY": 375,
+          "pathType": "none",
+          "cx": 571,
+          "cy": 395,
+          "viaX": 571,
+          "viaY": 395,
+          "isScreen": false
+        },
+        "D4": {
+          "active": false,
+          "x": 220,
+          "y": 200,
+          "endX": 220,
+          "endY": 200,
+          "pathType": "none",
+          "cx": 220,
+          "cy": 200,
+          "viaX": 220,
+          "viaY": 200,
+          "isScreen": false
+        },
+        "D5": {
+          "active": false,
+          "x": 590,
+          "y": 200,
+          "endX": 590,
+          "endY": 200,
+          "pathType": "none",
+          "cx": 590,
+          "cy": 200,
+          "viaX": 590,
+          "viaY": 200,
+          "isScreen": false
+        }
+      }
+    }
+  ]
+}
